@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Eureka Fieldworks Agency">
+<title>Eureka Fieldworks Agency</title>
+<rect width="1024" height="1024" fill="#F7F4EC"/>
+<g transform="translate(512 512) scale(1.22) translate(-535 -512)"><g fill="none" stroke="#2E9E5B" stroke-linecap="round" stroke-linejoin="round">
+<path d="M512.0 728.0 L512.0 242.0" stroke-width="11"/>
+<path d="M512.0 400.0 L448.0 336.0 L448.0 315.0" stroke-width="11"/>
+<path d="M512.0 340.0 L574.0 278.0" stroke-width="11"/>
+<path d="M552.0 728.0 L552.0 520.0 L616.0 456.0 L616.0 389.0" stroke-width="11"/>
+<path d="M552.0 620.0 L602.0 570.0" stroke-width="11"/>
+<path d="M472.0 728.0 L472.0 560.0 L420.0 508.0 L420.0 457.0" stroke-width="11"/>
+<path d="M420.0 478.0 L378.0 436.0" stroke-width="11"/>
+<circle cx="512.0" cy="225.0" r="17" stroke-width="9"/>
+<circle cx="448.0" cy="298.0" r="17" stroke-width="9"/>
+<circle cx="586.0" cy="266.0" r="17" stroke-width="9"/>
+<circle cx="616.0" cy="372.0" r="17" stroke-width="9"/>
+<circle cx="614.0" cy="558.0" r="17" stroke-width="9"/>
+<circle cx="420.0" cy="440.0" r="17" stroke-width="9"/>
+<circle cx="366.0" cy="424.0" r="17" stroke-width="9"/>
+</g>
+<path d="M418.0 736.0 C418.0 660.0 322.7 586.5 285.0 504.7 A250 250 0 1 1 739.0 504.7 C701.3 586.5 606.0 660.0 606.0 736.0 Z" fill="none" stroke="#2F7BFF" stroke-width="38" stroke-linejoin="round"/>
+<rect x="402" y="784" width="220" height="36" rx="18" fill="#D99A0E"/>
+<rect x="402" y="836" width="214" height="36" rx="18" fill="#D99A0E"/>
+<rect x="402" y="888" width="158" height="36" rx="18" fill="#D99A0E"/>
+<rect x="402" y="802" width="40" height="104" rx="8" fill="#D99A0E"/>
+<path d="M705.0 132.0 Q717.7 217.3 803.0 230.0 Q717.7 242.7 705.0 328.0 Q692.3 242.7 607.0 230.0 Q692.3 217.3 705.0 132.0 Z" fill="#D99A0E"/></g>
+</svg>
