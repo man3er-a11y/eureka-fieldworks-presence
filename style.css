@@ -1,0 +1,122 @@
+/* Hallmark · shape: kept order, recomposed · genre: editorial · theme: brand · redesign: full
+ * paper: oklch(96.6% 0.012 88) · accent: oklch(60.5% 0.205 260) · display: Hepta Slab · body: Hanken Grotesk · hero: Counter · nav: lockup left, links and phone right · footer: navy mast, reversed lockup over the legal lines · signature: the phone number set large in a navy call card beside the headline
+ * axes: light/slab-serif/chromatic-blue · posture: Counter · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S3 R4 V4 · weakest: S, the page has no photos or proof of its own; leaned on the brand lockup, the real phone number and the trade list set large instead of stock pictures */
+/* Hallmark · reworded "set up and run for you" lede, title and description to drop the dash · 19 names the dash */
+/* Hallmark · dismissed 19 · "All rights reserved" sits in the legal line, and legal text is never reworded in a redesign */
+/* Hallmark · reworded "How it works" heading to "From free consult to answered calls" · 54 reads it as an eyebrow; the nav link keeps "How it works" */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Hepta Slab"; src: url("./images/hepta-slab-latin.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("./images/hanken-grotesk-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root { --display-weight: 600; --header-h: 88px; }
+body { font-size: 1.0625rem; }
+h1, h2, h3 { color: var(--color-ink); }
+.grid12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); }
+
+/* Links and the one button */
+a { text-decoration-color: var(--color-accent); }
+a:hover { color: var(--color-ink-2); text-decoration-thickness: 2px; }
+a:active { color: var(--color-accent); }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 var(--space-lg); border-radius: var(--radius-card); background: var(--color-ink); color: var(--color-paper); font-weight: 600; text-decoration: none; transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-ink-2); color: var(--color-paper); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.on-navy .btn { background: var(--color-paper); color: var(--color-ink); }
+.on-navy .btn:hover { background: var(--color-paper-3); color: var(--color-ink); }
+.on-navy :focus-visible { outline-color: var(--color-gold); }
+
+/* Header */
+.site-header { background: var(--color-paper); position: relative; z-index: var(--z-sticky-nav); }
+.site-header .bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: var(--header-h); }
+.brand { display: block; flex: none; }
+.brand img { height: 60px; width: auto; }
+.site-nav { display: flex; align-items: center; gap: var(--space-lg); flex-wrap: wrap; justify-content: flex-end; }
+.site-nav a { text-decoration: none; font-size: var(--text-md); }
+.site-nav a:not(.btn):hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+.site-nav .tel { font-variant-numeric: tabular-nums; font-weight: 600; }
+.site-nav .btn { min-height: 44px; }
+@media (min-width: 60rem) { .site-header { position: sticky; top: 0; box-shadow: 0 1px 0 var(--color-rule); } }
+
+/* Hero: Counter */
+.hero { padding-block: var(--space-2xl) var(--space-3xl); }
+.hero .grid12 { align-items: center; row-gap: var(--space-2xl); }
+.hero-copy { grid-column: 1 / span 7; }
+@media (min-width: 60rem) { .hero .grid12 { align-items: end; } }
+.hero h1 { max-width: 12ch; font-size: clamp(2.75rem, 6vw + 0.5rem, 7rem); line-height: 0.98; }
+.hero .lead { margin-block: var(--space-lg) var(--space-xl); color: var(--color-ink-2); max-width: 40ch; }
+.call-card { grid-column: 8 / span 5; background: var(--color-navy); color: var(--color-on-navy); border-radius: var(--radius-card); padding: var(--space-xl); border-top: 6px solid var(--color-gold); }
+.call-card .label { font-size: var(--text-sm); color: var(--color-on-navy-muted); margin-bottom: var(--space-xs); }
+.call-card .number { display: block; font-family: var(--font-display); font-weight: 600; font-size: clamp(1.75rem, 3.2vw + 0.25rem, 3.5rem); line-height: 1.05; letter-spacing: -0.01em; color: var(--color-on-navy); text-decoration: none; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.call-card .number:hover { text-decoration: underline; text-decoration-color: var(--color-gold); text-decoration-thickness: 2px; }
+.call-card .number:active { color: var(--color-gold); }
+.call-card .email { display: inline-block; margin-top: var(--space-lg); padding-top: var(--space-lg); border-top: 1px solid var(--color-navy-rule); width: 100%; color: var(--color-on-navy); overflow-wrap: anywhere; text-decoration-color: var(--color-gold); }
+.call-card .email:hover, .call-card .email:active { color: var(--color-gold); }
+.call-card .icon { width: 168px; height: auto; margin-bottom: auto; padding-bottom: var(--space-xl); }
+@media (min-width: 60rem) { .call-card { display: flex; flex-direction: column; min-height: min(640px, 74dvh); } }
+@media (max-width: 60rem) { .call-card .icon { width: 96px; } }
+@media (min-width: 60rem) { .hero { min-height: calc(100dvh - var(--header-h)); display: grid; align-items: center; padding-block: var(--space-xl); } }
+
+/* Story: statement beside the rest of the paragraph */
+.story { padding-block: var(--section-gap-s) var(--section-gap); border-top: 1px solid var(--color-rule); }
+.story .grid12 { row-gap: var(--space-xl); align-items: end; }
+.statement { grid-column: 1 / span 7; font-family: var(--font-display); font-weight: 400; font-size: var(--text-display-s); line-height: 1.1; letter-spacing: -0.015em; color: var(--color-ink); max-width: 18ch; text-wrap: balance; }
+.story-rest { grid-column: 9 / span 4; color: var(--color-ink-2); font-size: var(--text-lead); line-height: 1.5; }
+
+/* Services: head beside rows */
+.services { padding-block: var(--section-gap) var(--section-gap-s); }
+.services .head { grid-column: 1 / span 4; align-self: start; position: sticky; top: calc(var(--header-h) + var(--space-xl)); }
+.service-list { grid-column: 5 / span 8; list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--color-rule-strong); }
+.service-list li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); padding-block: var(--space-xl); border-bottom: 1px solid var(--color-rule); }
+.service-list p { color: var(--color-muted); }
+
+/* Steps: a band of paper-2 */
+.steps-band { background: var(--color-paper-2); padding-block: var(--section-gap-s); }
+.steps-band h2 { max-width: 16ch; margin-bottom: var(--space-2xl); }
+.steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
+.steps li { counter-increment: step; border-top: 2px solid var(--color-rule-strong); padding-top: var(--space-lg); }
+.steps li::before { content: counter(step); display: block; font-family: var(--font-display); font-weight: 600; font-size: var(--text-display); line-height: 1; color: var(--color-blue); margin-bottom: var(--space-lg); font-variant-numeric: lining-nums; }
+.steps h3 { margin-bottom: var(--space-sm); }
+.steps p { color: var(--color-muted); max-width: 34ch; }
+
+/* Who we work with: navy statement band */
+.audience { background: var(--color-navy); color: var(--color-on-navy); padding-block: var(--section-gap); }
+.audience h2 { color: var(--color-on-navy); grid-column: 1 / -1; margin-bottom: var(--space-xl); }
+.audience .intro-line { grid-column: 1 / span 8; font-size: var(--text-lead); color: var(--color-on-navy-muted); margin-bottom: var(--space-lg); }
+.trades { grid-column: 1 / span 11; font-family: var(--font-display); font-weight: 400; font-size: var(--text-display-s); line-height: 1.15; letter-spacing: -0.015em; color: var(--color-on-navy); text-wrap: balance; max-width: none; }
+.audience .close-line { grid-column: 1 / span 8; margin-top: var(--space-xl); font-size: var(--text-lead); color: var(--color-gold); font-weight: 600; }
+
+/* Consult */
+.consult { padding-block: var(--section-gap-l) var(--section-gap); }
+.consult .grid12 { row-gap: var(--space-xl); align-items: end; }
+.consult-copy { grid-column: 1 / span 7; }
+.consult-copy p { margin-top: var(--space-lg); color: var(--color-ink-2); font-size: var(--text-lead); max-width: 46ch; }
+.consult-actions { grid-column: 9 / span 4; display: flex; flex-direction: column; gap: var(--space-md); align-items: flex-start; }
+.consult-actions .tel { font-family: var(--font-display); font-weight: 600; font-size: var(--text-xl); text-decoration: none; font-variant-numeric: lining-nums tabular-nums; }
+.consult-actions .tel:hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+
+/* Footer: navy mast */
+.site-footer { background: var(--color-navy); color: var(--color-on-navy-muted); padding-block: var(--space-3xl) var(--space-2xl); font-size: var(--text-sm); }
+.site-footer .lockup { height: 64px; width: auto; margin-bottom: var(--space-xl); }
+.site-footer .legal { display: grid; gap: var(--space-xs); max-width: 60ch; }
+.site-footer a { color: var(--color-on-navy); text-decoration-color: var(--color-gold); }
+.site-footer a:hover, .site-footer a:active { color: var(--color-gold); }
+.site-footer .quiet { margin-top: var(--space-lg); }
+
+@media (max-width: 60rem) {
+  .hero-copy, .call-card, .statement, .story-rest, .services .head, .service-list, .consult-copy, .consult-actions, .trades, .audience .intro-line, .audience .close-line { grid-column: 1 / -1; }
+  .services .head { position: static; margin-bottom: var(--space-xl); }
+  .call-card { max-width: 28rem; }
+  .steps { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+}
+@media (max-width: 40rem) {
+  .site-header .bar { flex-direction: column; align-items: flex-start; gap: var(--space-sm); padding-block: var(--space-md); }
+  .brand img { height: 48px; }
+  .site-nav { justify-content: flex-start; gap: var(--space-sm) var(--space-md); }
+  .service-list li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+  .call-card { padding: var(--space-lg); }
+  .call-card .email { font-size: var(--text-sm); white-space: nowrap; overflow-wrap: normal; }
+  .steps li::before { font-size: var(--text-display-s); }
+}

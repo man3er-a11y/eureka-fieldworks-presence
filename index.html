@@ -3,200 +3,138 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Eureka Fieldworks — AI Receptionist, Chatbots &amp; Reviews for Local Businesses</title>
-  <meta name="description" content="AI that answers your phone, replies to your leads, and gets you more five-star reviews — set up and run for you. Eureka Fieldworks works with local service businesses." />
+  <title>Eureka Fieldworks: AI Receptionist, Chatbots &amp; Reviews for Local Businesses</title>
+  <meta name="description" content="AI that answers your phone, replies to your leads, and gets you more five-star reviews, set up and run for you. Eureka Fieldworks works with local service businesses." />
   <link rel="canonical" href="https://eurekafieldworks.com/" />
-  <meta property="og:title" content="Eureka Fieldworks — AI Receptionist, Chatbots &amp; Reviews for Local Businesses" />
-  <meta property="og:description" content="AI that answers your phone, replies to your leads, and gets you more five-star reviews — set up and run for you." />
+  <meta property="og:title" content="Eureka Fieldworks: AI Receptionist, Chatbots &amp; Reviews for Local Businesses" />
+  <meta property="og:description" content="AI that answers your phone, replies to your leads, and gets you more five-star reviews, set up and run for you." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://eurekafieldworks.com/" />
-  <style>
-    :root{
-      --green:#173f2c; --green-2:#1d4a33; --cream:#faf6ef; --paper:#fffdf8;
-      --sand:#c9a25e; --ink:#1c2321; --muted:#4c554f; --line:#e4ddcb;
-      --radius:14px;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;color:var(--ink);background:var(--cream)}
-    h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.2;color:var(--green);margin:0}
-    a{color:var(--green-2)}
-    .wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
-
-    /* Header */
-    header{position:sticky;top:0;z-index:10;background:rgba(250,246,239,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
-    .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
-    .brand{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;letter-spacing:.02em;color:var(--green);text-decoration:none}
-    .brand span{color:var(--sand)}
-    nav{display:flex;gap:1.15rem;flex-wrap:wrap;align-items:center}
-    nav a{text-decoration:none;font-size:.95rem;color:var(--ink)}
-    nav a:hover{color:var(--green-2);text-decoration:underline}
-    .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:.65rem 1.2rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--green)}
-    .btn:hover{background:var(--green-2)}
-    .btn.light{background:transparent;color:var(--green)}
-    .btn.light:hover{background:#efe8d8}
-    nav .btn{color:#fff;padding:.5rem 1rem}
-    nav .btn:hover{color:#fff;text-decoration:none}
-
-    /* Hero */
-    .hero{padding:4rem 0 2.2rem;text-align:left}
-    .hero h1{font-size:2.7rem;max-width:16ch}
-    .hero p.lede{font-size:1.2rem;color:var(--muted);max-width:56ch;margin:1.1rem 0 1.6rem}
-    .cta-row{display:flex;gap:.8rem;flex-wrap:wrap}
-
-    .intro{padding:0 0 3rem}
-    .intro p{font-size:1.08rem;color:var(--muted);max-width:62ch;margin:0}
-
-    section{padding:3rem 0}
-    section[id],#consult{scroll-margin-top:5.25rem}
-    @media (max-width:900px){ section[id],#consult{scroll-margin-top:8.5rem} }
-    section h2{font-size:1.9rem;margin-bottom:.6rem}
-    section .sub{color:var(--muted);max-width:62ch;margin:0 0 1.8rem}
-
-    /* Cards */
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-    .grid.services{grid-template-columns:repeat(auto-fit,minmax(16.5rem,1fr))}
-    .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:0;overflow:hidden}
-    .card-body{padding:1.15rem 1.35rem 1.3rem}
-    .card h3{font-size:1.12rem;margin-bottom:.45rem}
-    .card p{margin:0;color:var(--muted);font-size:.98rem}
-
-    /* Steps */
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-    .step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem}
-    .step .num{display:inline-block;background:var(--green);color:#fff;font-weight:700;border-radius:999px;width:1.9rem;height:1.9rem;line-height:1.9rem;text-align:center;margin-bottom:.7rem}
-    .step h3{font-size:1.1rem;margin-bottom:.4rem}
-    .step p{margin:0;color:var(--muted);font-size:.98rem}
-
-    /* Audience + consult + footer */
-    .audience p{color:var(--muted);max-width:62ch;margin:1rem 0 0;font-size:1.05rem}
-    .contact{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem}
-    .contact p{color:var(--muted);max-width:60ch}
-    footer{border-top:1px solid var(--line);padding:2rem 0 2.6rem;margin-top:3rem;font-size:.92rem;color:var(--muted)}
-    footer .cols{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:flex-start}
-    footer strong{color:var(--green)}
-    footer .legal{max-width:46ch}
-    footer .quiet{margin-top:.85rem;font-size:.85rem}
-    footer .quiet a{color:var(--muted);text-decoration:underline}
-
-    @media (max-width:760px){
-      section[id],#consult{scroll-margin-top:10.5rem}
-      .bar{padding:.6rem 0}
-      .brand{font-size:1.1rem}
-      nav{gap:.8rem;font-size:.92rem}
-      .hero{padding:2.6rem 0 1.6rem}
-      .hero h1{font-size:2.05rem}
-      .grid,.grid.services,.steps{grid-template-columns:1fr}
-    }
-  </style>
+  <link rel="icon" href="images/eureka-fieldworks-favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="images/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon-180.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="/">Eureka <span>Fieldworks</span></a>
-    <nav aria-label="Main">
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="/"><img src="images/eureka-fieldworks-lockup-horizontal.svg" width="193" height="60" alt="Eureka Fieldworks" /></a>
+    <nav class="site-nav" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#how-it-works">How it works</a>
       <a href="#who-we-serve">Who we serve</a>
+      <a class="tel" href="tel:+15207292343">(520) 729-2343</a>
       <a class="btn" href="#consult">Book a consult</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="wrap hero">
-    <h1>Never miss another customer.</h1>
-    <p class="lede">AI that answers your phone, replies to your leads, and gets you more five-star reviews — set up and run for you.</p>
-    <div class="cta-row">
-      <a class="btn" href="mailto:yvinson@eurekafieldworks.com?subject=Free%20consult%20request&amp;body=Business%20name%3A%0AType%20of%20business%3A%0ACity%3A%0ABest%20way%20to%20reach%20you%3A%0AAnything%20you%27d%20like%20us%20to%20know%3A">Book a free consult</a>
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="container grid12">
+      <div class="hero-copy">
+        <h1 id="hero-h">Never miss another customer.</h1>
+        <p class="lead">AI that answers your phone, replies to your leads, and gets you more five-star reviews, set up and run for you.</p>
+        <a class="btn" href="mailto:yvinson@eurekafieldworks.com?subject=Free%20consult%20request&amp;body=Business%20name%3A%0AType%20of%20business%3A%0ACity%3A%0ABest%20way%20to%20reach%20you%3A%0AAnything%20you%27d%20like%20us%20to%20know%3A">Book a free consult</a>
+      </div>
+      <aside class="call-card on-navy" aria-label="Call or email">
+        <img class="icon" src="images/eureka-fieldworks-icon-only.svg" width="168" height="168" alt="" />
+        <p class="label">Call us</p>
+        <a class="number" href="tel:+15207292343">(520) 729-2343</a>
+        <a class="email" href="mailto:yvinson@eurekafieldworks.com">yvinson@eurekafieldworks.com</a>
+      </aside>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap intro">
-    <p>You run a local business. You're on a job, under a sink, or with a patient, and the phone rings. If nobody answers, that customer calls the next company on the list. I started Eureka Fieldworks to fix that. We set up AI tools that answer every call, reply to every lead, and keep your reputation growing while you do the actual work. You don't learn new software or hire anyone. We build it, run it, and send you a report each month showing what it caught.</p>
-  </div>
+  <section class="story" aria-label="Why Eureka Fieldworks">
+    <div class="container grid12">
+      <p class="statement">You run a local business. You’re on a job, under a sink, or with a patient, and the phone rings.</p>
+      <p class="story-rest">If nobody answers, that customer calls the next company on the list. I started Eureka Fieldworks to fix that. We set up AI tools that answer every call, reply to every lead, and keep your reputation growing while you do the actual work. You don’t learn new software or hire anyone. We build it, run it, and send you a report each month showing what it caught.</p>
+    </div>
+  </section>
 
-  <section class="wrap" id="services" aria-labelledby="services-h">
-    <h2 id="services-h">What we set up for you</h2>
-    <div class="grid services">
-      <div class="card">
-        <div class="card-body">
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="container grid12">
+      <div class="head">
+        <h2 id="services-h">What we set up for you</h2>
+      </div>
+      <ul class="service-list">
+        <li>
           <h3>AI Receptionist</h3>
           <p>It answers every call around the clock, books appointments right into your calendar, and texts you the details. No more voicemail, and no more lost jobs after hours.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-body">
+        </li>
+        <li>
           <h3>AI Chatbot</h3>
           <p>It answers questions on your website and by text in seconds, then turns visitors into booked appointments, even at 11 PM.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-body">
+        </li>
+        <li>
           <h3>Review Automation</h3>
           <p>After every job, your customers get a friendly text asking for a Google review. Happy customers leave five stars, and unhappy ones come to you privately first, so you can make it right.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-body">
+        </li>
+        <li>
           <h3>Local SEO</h3>
           <p>We clean up and optimize your Google Business Profile and listings, so you show up on the map when people nearby search for what you do.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-body">
+        </li>
+        <li>
           <h3>Fast Websites</h3>
           <p>A clean, mobile-first website that loads fast and makes calling you one tap away. Built for you, without the agency runaround.</p>
-        </div>
-      </div>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section class="wrap" id="how-it-works" aria-labelledby="how-h">
-    <h2 id="how-h">How it works</h2>
-    <div class="steps">
-      <div class="step">
-        <div class="num">1</div>
-        <h3>Free consult (15 minutes).</h3>
-        <p>We look at how calls and leads come in today and where they're slipping through the cracks.</p>
-      </div>
-      <div class="step">
-        <div class="num">2</div>
-        <h3>We set it up.</h3>
-        <p>You approve the plan, and we handle the build, the testing and the launch.</p>
-      </div>
-      <div class="step">
-        <div class="num">3</div>
-        <h3>You get the calls.</h3>
-        <p>Each month you get a simple report showing calls answered, leads captured and reviews gained.</p>
-      </div>
+  <section class="steps-band" id="how-it-works" aria-labelledby="how-h">
+    <div class="container">
+      <h2 id="how-h">From free consult to answered calls</h2>
+      <ol class="steps">
+        <li>
+          <h3>Free consult (15 minutes).</h3>
+          <p>We look at how calls and leads come in today and where they’re slipping through the cracks.</p>
+        </li>
+        <li>
+          <h3>We set it up.</h3>
+          <p>You approve the plan, and we handle the build, the testing and the launch.</p>
+        </li>
+        <li>
+          <h3>You get the calls.</h3>
+          <p>Each month you get a simple report showing calls answered, leads captured and reviews gained.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <section class="wrap audience" id="who-we-serve" aria-labelledby="who-h">
-    <h2 id="who-h">Who we work with</h2>
-    <p>Local service businesses that live on the phone: plumbers, HVAC, electricians, roofers, dentists, chiropractors, med spas, auto shops, salons, law offices and more. If a missed call costs you money, we should talk.</p>
+  <section class="audience on-navy" id="who-we-serve" aria-labelledby="who-h">
+    <div class="container grid12">
+      <h2 id="who-h">Who we work with</h2>
+      <p class="intro-line">Local service businesses that live on the phone:</p>
+      <p class="trades">plumbers, HVAC, electricians, roofers, dentists, chiropractors, med spas, auto shops, salons, law offices and more.</p>
+      <p class="close-line">If a missed call costs you money, we should talk.</p>
+    </div>
   </section>
 
-  <section class="wrap" id="consult" aria-labelledby="consult-h">
-    <div class="contact">
-      <h2 id="consult-h">Stop losing customers to voicemail.</h2>
-      <p>Book a free 15-minute consult. We'll show you exactly where leads are slipping away and what it would take to catch them, with no pressure and no obligation.</p>
-      <div class="cta-row">
+  <section class="consult" id="consult" aria-labelledby="consult-h">
+    <div class="container grid12">
+      <div class="consult-copy">
+        <h2 id="consult-h">Stop losing customers to voicemail.</h2>
+        <p>Book a free 15-minute consult. We’ll show you exactly where leads are slipping away and what it would take to catch them, with no pressure and no obligation.</p>
+      </div>
+      <div class="consult-actions">
         <a class="btn" href="mailto:yvinson@eurekafieldworks.com?subject=Free%20consult%20request&amp;body=Business%20name%3A%0AType%20of%20business%3A%0ACity%3A%0ABest%20way%20to%20reach%20you%3A%0AAnything%20you%27d%20like%20us%20to%20know%3A">Book a free consult</a>
+        <a class="tel" href="tel:+15207292343">(520) 729-2343</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap cols">
+<footer class="site-footer on-navy">
+  <div class="container">
+    <img class="lockup" src="images/eureka-fieldworks-lockup-horizontal-reversed.svg" width="206" height="64" alt="Eureka Fieldworks Agency" />
     <div class="legal">
-      Eureka Fieldworks Agency is a brand of Eureka Fieldworks, Mesa, Arizona.
-      4406 E Main St, Mesa, AZ 85205 · <a href="mailto:yvinson@eurekafieldworks.com">yvinson@eurekafieldworks.com</a>
-      · © 2026 Eureka Fieldworks. All rights reserved.
-      <div class="quiet"><a href="/websites/">Website design services</a></div>
+      <p>Eureka Fieldworks Agency is a brand of Eureka Fieldworks, Mesa, Arizona.</p>
+      <p>4406 E Main St, Mesa, AZ 85205</p>
+      <p><a href="mailto:yvinson@eurekafieldworks.com">yvinson@eurekafieldworks.com</a></p>
+      <p>© 2026 Eureka Fieldworks. All rights reserved.</p>
     </div>
   </div>
 </footer>
